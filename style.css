@@ -11,3 +11,19 @@ img {
     max-height: 400px;
     object-fit: cover;
 }
+
+/* Responsive media query */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
