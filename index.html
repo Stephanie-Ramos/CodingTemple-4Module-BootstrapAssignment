@@ -241,17 +241,23 @@
 
         <hr class="my-5">
 
-        <!-- Button Utilities -->
-        <div class="mt-5">
-            <h2 class="mb-4">Button Utilities</h2>
+         <!-- Bootstrap Button Utilities -->
+        <section aria-labelledby="buttons-heading">
+            <h2 id="buttons-heading" class="mb-4">Button Utilities</h2>
 
-            <!-- Visible on all screen sizes -->
-            <button class="btn btn-primary">Always Visible Button</button>
+            <!-- Visible on All Screen Sizes -->
+            <button type="button" class="btn btn-primary">Always Visible Button</button>
 
-            <!-- Hidden on small screens, visible on medium and larger -->
-            <button class="btn btn-warning d-none d-md-block mt-3">Hidden on Small Screens</button>
+            <!-- Hidden on Small Screens -->
+            <button
+                type="button"
+                class="btn btn-warning d-none d-md-inline-block ms-md-2"
+            >Hidden on Small Screens
+            </button>
+        </section>
 
-            <hr class="my-5">
+        <hr class="my-5">
+
             <h2 id="contact" class="mb-4">Contact</h2>
             <p>Email: info@example.com</p>
             <p>Phone: (123) 456-7890</p>            
